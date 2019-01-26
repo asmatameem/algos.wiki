@@ -15,3 +15,4 @@ Best case: Equal partitions in each level. (3,6,5,4,2,1, -1). Each level the wor
 ## Merge Sort
 
 ## Heap Sort
+BST keep the data there is no guarantee that BST is going to be balanced. It gives us data in sorted order with in order traversal. This would give us the kth largest element in the data set. Or AVL and RBL trees are more balanced. But if our problem set is only to get a min and delete the min, those trees are an overkill. Hence, heap simplifies the need to get this.Array implementation can get complex when maintained in a sorted or an unsorted array. 
